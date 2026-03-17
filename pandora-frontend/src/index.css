@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+  background: #eef2ff;
+}
+
+/* ────────────────────────────────────────────
+   CLAY CARD  — replaces the old glass-card
+   Soft white card with pastel 3-D shadow
+──────────────────────────────────────────── */
+.glass-card {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow:
+    0 2px 0px rgba(255, 255, 255, 0.9) inset,
+    0 -1px 0px rgba(0, 0, 0, 0.04) inset,
+    8px 8px 24px rgba(124, 58, 237, 0.1),
+    0 4px 16px rgba(0, 0, 0, 0.06);
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(-12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.25s ease-out;
+}

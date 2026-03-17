@@ -1,0 +1,16 @@
+INSERT INTO categories (name) VALUES ('Entertainment');
+INSERT INTO categories (name) VALUES ('Lifestyle');
+INSERT INTO categories (name) VALUES ('Education');
+INSERT INTO categories (name) VALUES ('Productivity');
+INSERT INTO categories (name) VALUES ('Social Apps');
+INSERT INTO categories (name) VALUES ('Photo & Video');
+INSERT INTO categories (name) VALUES ('Health & Fitness');
+INSERT INTO categories (name) VALUES ('Utility Apps');
+INSERT INTO categories (name) VALUES ('Puzzle');
+INSERT INTO categories (name) VALUES ('Simulation');
+INSERT INTO categories (name) VALUES ('Racing');
+INSERT INTO categories (name) VALUES ('Adventure');
+INSERT INTO categories (name) VALUES ('Role Playing');
+INSERT INTO categories (name) VALUES ('Action');
+INSERT INTO categories (name) VALUES ('Strategy');
+INSERT INTO categories (name) VALUES ('Board');
